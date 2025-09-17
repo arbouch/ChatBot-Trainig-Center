@@ -1,0 +1,41 @@
+two types of LLM (large language models)
+ 1 base LLM : predict next word based on text training data 
+ 2 instruction tuned LLM : tries to follow instructions
+ RLHF : reoinforcement learning with human feedback
+ 
+ 2 main keys for best prompt 
+  1) right clear and specfic instructions
+  2) give the model time to think
+  /////////////////////////////////////////
+  temperature=0 → deterministic
+
+The model will always give the same response to the same prompt.
+
+It focuses on the most likely answer.
+
+Best for coding, factual Q&A, or reproducible results.
+
+temperature=1 (default) → balanced
+
+Some randomness, some creativity.
+
+You might get slightly different wording each time.
+
+temperature=2 (high) → very creative / random
+
+Responses can be surprising, less predictable.
+
+Useful for brainstorming, poetry, or generating many variations.
+
+How to reduce Hallucination : First Find relevenat information then answer the question based on the relevant informations
+											ITERATIVE PROMPT DEVELOPMENT
+						1 Try something
+						2 Analyse where the result does not give what you want
+						3 Clarify instructions give more time to think 
+						4 Refine prompt with a batch of exemples
+											SUMMARIZING
+											INFERRING = استنتاج
+											Transforming = translating to a different language and more
+											EXPANDING = expanding a shorter text to a longer text
+											CHATBOT
+											https://learn.deeplearning.ai/accomplishments/72df1fc7-51b7-44e9-a6bb-25fb3c65c22f?usp=sharing
